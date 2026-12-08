@@ -1,0 +1,66 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+**/.venv/
+**/venv/
+
+# Node dependencies
+**/node_modules/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Dependencies and generated files
+node_modules/
+**/node_modules/
+.venv/
+**/.venv/
+venv/
+**/venv/
+.env
+**/.env
+.env.*
+**/.env.*
+!.env.example
+__pycache__/
+*.pyc
+*.db
+*.sqlite
+*.sqlite3
+
+# Runtime repository data
+backend/data/
+data/
+
+# Python generated files
+**/__pycache__/
+*.pyc
+.pytest_cache/
+
+# Frontend generated files
+frontend/dist/
+dist/
+build/
+
+# Dependencies
+node_modules/
+**/node_modules/
+.venv/
+**/.venv/
+
+# Secrets
+.env
+**/.env
+.env.*
+**/.env.*
+!.env.example

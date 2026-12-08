@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="leftHex" x1="8" y1="8" x2="32" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#B44CFF"/>
+      <stop offset="100%" stop-color="#8B3DFF"/>
+    </linearGradient>
+    <linearGradient id="rightHex" x1="32" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00D9FF"/>
+      <stop offset="100%" stop-color="#00E5B0"/>
+    </linearGradient>
+    <linearGradient id="orbitGrad" x1="6" y1="42" x2="58" y2="22" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#B44CFF"/>
+      <stop offset="50%" stop-color="#348BFF"/>
+      <stop offset="100%" stop-color="#00D9FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#090A12"/>
+  <path d="M29 9L11 19.5V44.5L29 55" stroke="url(#leftHex)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M35 9L53 19.5V44.5L35 55" stroke="url(#rightHex)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M32 46V21M32 34L22 25M32 37L42 28" stroke="#93C5FD" stroke-width="3.2" stroke-linecap="round"/>
+  <circle cx="32" cy="48" r="4" fill="#8B3DFF"/>
+  <circle cx="32" cy="19" r="3.6" fill="#B44CFF"/>
+  <circle cx="21" cy="24" r="3.8" fill="#00D9FF"/>
+  <circle cx="43" cy="27" r="3.8" fill="#00E5B0"/>
+  <ellipse cx="32" cy="33" rx="26" ry="9.5" transform="rotate(-18 32 33)" stroke="url(#orbitGrad)" stroke-width="2.4" stroke-opacity="0.9"/>
+</svg>
